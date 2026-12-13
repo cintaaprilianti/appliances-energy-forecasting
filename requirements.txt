@@ -1,0 +1,8 @@
+numpy<2
+pandas
+scikit-learn
+statsmodels
+catboost
+matplotlib
+scipy
+# L0Learn: install in a separate Python 3.10 environment, e.g. pip install l0learn

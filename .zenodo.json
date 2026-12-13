@@ -1,0 +1,13 @@
+{
+  "title": "Appliances Energy Forecasting: Linear Regularized Models vs CatBoost",
+  "description": "Code and exported results for a chronological comparison of OLS, Elastic Net, L0L2, and CatBoost for 10-minute appliance energy forecasting on the UCI Appliances Energy Prediction dataset.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Theopania, Alyaa Chalta", "affiliation": "Universitas Islam Negeri Sultan Syarif Kasim Riau"},
+    {"name": "Aprilianti, Cinta", "affiliation": "Universitas Islam Negeri Sultan Syarif Kasim Riau"},
+    {"name": "Muklis, Najah Karimah", "affiliation": "Universitas Islam Negeri Sultan Syarif Kasim Riau"},
+    {"name": "Raju, Rahma Permata", "affiliation": "Universitas Islam Negeri Sultan Syarif Kasim Riau"}
+  ],
+  "keywords": ["CatBoost", "Elastic Net", "L0L2", "linear regression", "energy forecasting"]
+}

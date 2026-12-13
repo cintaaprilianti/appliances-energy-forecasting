@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this software."
+title: "Appliances Energy Forecasting: Linear Regularized Models vs CatBoost"
+type: software
+authors:
+  - family-names: Theopania
+    given-names: Alyaa Chalta
+  - family-names: Aprilianti
+    given-names: Cinta
+  - family-names: Muklis
+    given-names: Najah Karimah
+  - family-names: Raju
+    given-names: Rahma Permata
+license: MIT
