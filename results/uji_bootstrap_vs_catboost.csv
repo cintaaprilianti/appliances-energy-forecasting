@@ -1,0 +1,4 @@
+pembanding,selisih_rata2_MSE,CI_95_bawah,CI_95_atas,bermakna_5%,lebih_baik
+OLS vs CatBoost,-41.36,-229.06,115.21,False,OLS
+Elastic Net vs CatBoost,-16.13,-222.87,142.27,False,Elastic Net
+L0L2 vs CatBoost,-41.27,-220.65,117.26,False,L0L2
